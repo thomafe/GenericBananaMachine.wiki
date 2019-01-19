@@ -1,5 +1,3 @@
-**_Organisation_**
-
 # Working process
 
 **Communication methods**
