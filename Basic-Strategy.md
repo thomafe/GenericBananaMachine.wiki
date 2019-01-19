@@ -1,5 +1,3 @@
-**_Basic strategy_**
-
 #  **User Interface**
 
  1. simple text based communication with the player
