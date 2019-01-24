@@ -1,6 +1,7 @@
 **Simone**
 - model methods
 - creative writing
+- documentation management 
 
 **Niklas**
 - view 
@@ -9,6 +10,7 @@
 **Tim**
 - controller
 - Level Design 
+- Quality management
 
 **Felix**
 - controller
