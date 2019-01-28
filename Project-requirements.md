@@ -31,3 +31,4 @@
 - answer riddle to move on 
 - different paths 
 - possibility of dying when failing at obstacles 
+- life points, difficuty options
