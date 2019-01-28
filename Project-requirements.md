@@ -25,6 +25,9 @@
 # Nice to haves 
 
 - graphical interface or user interface 
-- dynamical user input (Capitel letters..)
+- dynamical user input (Capitel letters...)
 - level generator 
 - expand game world 
+- answer riddle to move on 
+- different paths 
+- possibility of dying when failing at obstacles 
