@@ -31,4 +31,5 @@
 - answer riddle to move on 
 - different paths 
 - possibility of dying when failing at obstacles 
-- life points, difficuty options
+- life points, difficulty options (life points more or less) 
+- healing option
