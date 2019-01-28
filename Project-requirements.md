@@ -10,7 +10,7 @@
 - character can pick up items and put them into inventory
 - inventory where you can get an output of what items are inside 
 
-# Additional Must haves
+# Additional must haves
 
 - comments structured
 - coding style structured
