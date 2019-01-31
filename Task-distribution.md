@@ -1,17 +1,19 @@
 **Simone**
-- model methods
-- creative writing
-- documentation management 
+- Model
+- Creative Writing
+- Technical Docmentation
 
 **Niklas**
-- view 
-- creative writing
+- View
+- Creative Writing
+- Useability and User Experience
 
 **Tim**
-- controller
+- Control
 - Level Design 
-- Quality management
+- Quality Management
 
 **Felix**
-- controller
+- Control
+- Infrastructure
 - Projekt Management
