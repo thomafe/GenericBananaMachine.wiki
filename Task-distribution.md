@@ -1,19 +1,19 @@
 **Simone**
-- Model
+- Developer [Model]
 - Creative Writing
 - Technical Docmentation
 
 **Niklas**
-- View
+- Developer [View]
 - Creative Writing
 - Useability and User Experience
 
 **Tim**
-- Control
+- Developer [Control]
 - Level Design 
 - Quality Management
 
 **Felix**
-- Control
+- Developer [Control]
 - Infrastructure
 - Projekt Management
