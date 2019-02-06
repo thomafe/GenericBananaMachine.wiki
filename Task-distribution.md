@@ -9,7 +9,7 @@
 - Useability and User Experience
 
 **Tim**
-- Developer [Control]
+- Developer [Level Editor]
 - Level Design 
 - Quality Management
 
