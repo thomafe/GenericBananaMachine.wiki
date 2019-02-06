@@ -1,19 +1,19 @@
 **Simone**
-- Developer [Model]
+- Developer - Model Backend
 - Creative Writing
 - Technical Docmentation
 
 **Niklas**
-- Developer [View]
+- Developer - Input/Output
 - Creative Writing
 - Useability and User Experience
 
 **Tim**
-- Developer [Level Editor]
+- Developer - Level Editor
 - Level Design 
 - Quality Management
 
 **Felix**
-- Developer [Control]
+- Developer - Game Logic
 - Infrastructure
 - Project Management
