@@ -10,4 +10,4 @@ We're using [Google Coding Style](https://google.github.io/styleguide/javaguide.
 
 * Control makes sure actions are valid
 * Model keeps itself consistant (i.e. check for `null`)
-* Model Klasses do items
+* Model classes contain "do" methods. _Pending..._
