@@ -16,4 +16,4 @@
 **Felix**
 - Developer [Control]
 - Infrastructure
-- Projekt Management
+- Project Management
